@@ -1,4 +1,4 @@
-# CampusNav
+# CampusNav 🗺️
 
 Smart Campus Navigation — login, campus graph, Dijkstra, BFS nearest facility, blocked-road alternatives, emergency routes, favourites, admin.
 
